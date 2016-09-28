@@ -1,1 +1,1 @@
-Welcome to the helloMVC wiki!
+wiki 리스트 중 helloMVC 참조
